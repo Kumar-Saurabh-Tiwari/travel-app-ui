@@ -1,0 +1,66 @@
+{
+  "name": "travel-app",
+  "version": "1.0.1",
+  "private": true,
+  "author": {
+    "name": "Sanidhya Kumar Verma",
+    "email": "sanidhya.verma12345@gmail.com",
+    "url": "https://shubam.netlify.app/"
+  },
+  "description": "Travel UI/UX App for Camping",
+  "keywords": [
+    "reactjs",
+    "nextjs",
+    "vercel",
+    "react",
+    "travel",
+    "travel-website",
+    "tailwindcss",
+    "ui/ux",
+    "js",
+    "javascript",
+    "html",
+    "css"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/skumar/travel-app.git"
+  },
+  "homepage": "https://github.com/skumar/travel-app#readme",
+  "bugs": {
+    "url": "https://github.com/skumar/travel-app/issues",
+    "email": "sanidhya.verma12345@gmail.com"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "15.5.18",
+    "next-pwa": "^5.6.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.3",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "autoprefixer": "^10.4.24",
+    "postcss": "^8",
+    "tailwindcss": "^3",
+    "typescript": "^5.9.3"
+  },
+  "funding": [
+    {
+      "type": "patreon",
+      "url": "https://www.patreon.com/sanidhy"
+    },
+    {
+      "type": "Buy me a coffee",
+      "url": "https://www.buymeacoffee.com/sanidhy"
+    }
+  ]
+}
